@@ -1,0 +1,8 @@
+ vscode /
+*. suo
+*. user
+# Logs
+*. log
+
+# Future dependencies
+node_modules /
